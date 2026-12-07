@@ -61,6 +61,10 @@ Measured on an Apple M4, from the runs in `results/`:
   Re-fitting the threshold on just 20 human texts from the new domain, with no
   AI text needed, brings every detector to about 5%.
 
+## Trained models
+
+The four trained detectors (Logistic Regression, Linear SVM, XGBoost, fine-tuned DistilBERT) and `selected.json` are on Hugging Face: https://huggingface.co/author00/accused-by-default-detectors (MIT). They are not stored in this repo, because DistilBERT alone is 256 MB.
+
 ## The paper
 
 | Version | Files |
