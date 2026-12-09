@@ -32,8 +32,6 @@ The choice is stress-tested across:
 Two simple fixes are tested as well: calibrating each detector's threshold on
 human writing, and re-fitting it with 20 human texts from a new domain.
 
-CSE710, Advanced Artificial Intelligence.
-
 ## Key findings
 
 Measured on an Apple M4, from the runs in `results/`:
